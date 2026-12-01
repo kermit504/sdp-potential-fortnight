@@ -1,5 +1,6 @@
 from flask import Flask 
 import os 
+import random 
 app = Flask(__name__)  #creates a flask application 
 @app.route('/') #defines homepage?
 def home(): #display hello from sdp
